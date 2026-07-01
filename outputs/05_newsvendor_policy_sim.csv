@@ -1,0 +1,5 @@
+stocking_policy,underage_cost_eur,overage_cost_eur,total_cost_eur,fill_rate_pct
+50th Percentile (Median Forecast),390900.31,121286.84,512187.14,95.98
+Point Mean Forecast (LGBM),451419.65,101587.86,553007.51,95.36
+80th Percentile (Optimal q* = 0.80),143659.16,252560.6,396219.76,98.52
+90th Percentile (Conservative),86299.41,332045.71,418345.12,99.11

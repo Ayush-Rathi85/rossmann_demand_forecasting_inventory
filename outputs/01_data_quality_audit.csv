@@ -1,0 +1,4 @@
+step,rows,pct_retained
+1. Raw train.csv merged with store.csv,1017209,100.0
+2. Exclude closed store-days (Open == 0),844392,83.01
+3. Exclude open days with Sales == 0 (anomalies),844338,83.01

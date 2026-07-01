@@ -1,0 +1,16 @@
+fold,model,rmspe,mae,wmape_pct,bias
+Fold 1 (Summer 2014),Baseline 1: Same Weekday Last Week,0.43315,2292.4,33.52,37.16
+Fold 1 (Summer 2014),Baseline 2: Seasonal Naive (52w),0.17408,899.18,13.15,-57.35
+Fold 1 (Summer 2014),Baseline 3: Store Median (DOW x Promo),0.13884,734.91,10.75,-208.27
+Fold 1 (Summer 2014),Regularized Linear (Ridge on log1p),0.15475,764.57,11.18,327.32
+Fold 1 (Summer 2014),Global LightGBM (Optuna-Tuned),0.1413,687.52,10.05,306.84
+Fold 2 (Spring 2015),Baseline 1: Same Weekday Last Week,0.3393,1811.01,24.87,-65.57
+Fold 2 (Spring 2015),Baseline 2: Seasonal Naive (52w),0.17927,902.96,12.4,-226.04
+Fold 2 (Spring 2015),Baseline 3: Store Median (DOW x Promo),0.15844,841.95,11.56,-576.04
+Fold 2 (Spring 2015),Regularized Linear (Ridge on log1p),0.14692,746.25,10.25,-214.86
+Fold 2 (Spring 2015),Global LightGBM (Optuna-Tuned),0.12475,659.77,9.06,-179.33
+Fold 3 (Final Test: Summer 2015),Baseline 1: Same Weekday Last Week,0.41005,2189.79,31.38,-7.76
+Fold 3 (Final Test: Summer 2015),Baseline 2: Seasonal Naive (52w),0.17426,849.35,12.17,-221.55
+Fold 3 (Final Test: Summer 2015),Baseline 3: Store Median (DOW x Promo),0.14494,765.61,10.97,-302.62
+Fold 3 (Final Test: Summer 2015),Regularized Linear (Ridge on log1p),0.15812,754.41,10.81,234.27
+Fold 3 (Final Test: Summer 2015),Global LightGBM (Optuna-Tuned),0.12919,628.71,9.01,-8.81

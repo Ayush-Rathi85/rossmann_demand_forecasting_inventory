@@ -1,0 +1,91 @@
+{
+  "n_raw": 1017209,
+  "n_open": 844338,
+  "n_stores": 1115,
+  "n_long_gap_stores": 180,
+  "median_promo_uplift_pct": 40.56,
+  "wilcoxon_p": 2.9879226207556496e-184,
+  "comp_dist_spearman_rho": -0.0281,
+  "skew_raw": 1.59,
+  "skew_log": -0.11,
+  "final_fold_benchmarks": [
+    {
+      "fold": "Fold 3 (Final Test: Summer 2015)",
+      "model": "Baseline 1: Same Weekday Last Week",
+      "rmspe": 0.41005,
+      "mae": 2189.79,
+      "wmape_pct": 31.38,
+      "bias": -7.76
+    },
+    {
+      "fold": "Fold 3 (Final Test: Summer 2015)",
+      "model": "Baseline 2: Seasonal Naive (52w)",
+      "rmspe": 0.17426,
+      "mae": 849.35,
+      "wmape_pct": 12.17,
+      "bias": -221.55
+    },
+    {
+      "fold": "Fold 3 (Final Test: Summer 2015)",
+      "model": "Baseline 3: Store Median (DOW x Promo)",
+      "rmspe": 0.14494,
+      "mae": 765.61,
+      "wmape_pct": 10.97,
+      "bias": -302.62
+    },
+    {
+      "fold": "Fold 3 (Final Test: Summer 2015)",
+      "model": "Regularized Linear (Ridge on log1p)",
+      "rmspe": 0.15812,
+      "mae": 754.41,
+      "wmape_pct": 10.81,
+      "bias": 234.27
+    },
+    {
+      "fold": "Fold 3 (Final Test: Summer 2015)",
+      "model": "Global LightGBM (Optuna-Tuned)",
+      "rmspe": 0.12919,
+      "mae": 628.71,
+      "wmape_pct": 9.01,
+      "bias": -8.81
+    }
+  ],
+  "interval_80_coverage_pct": 72.14,
+  "newsvendor_sim": [
+    {
+      "stocking_policy": "50th Percentile (Median Forecast)",
+      "underage_cost_eur": 390900.31,
+      "overage_cost_eur": 121286.84,
+      "total_cost_eur": 512187.14,
+      "fill_rate_pct": 95.98
+    },
+    {
+      "stocking_policy": "Point Mean Forecast (LGBM)",
+      "underage_cost_eur": 451419.65,
+      "overage_cost_eur": 101587.86,
+      "total_cost_eur": 553007.51,
+      "fill_rate_pct": 95.36
+    },
+    {
+      "stocking_policy": "80th Percentile (Optimal q* = 0.80)",
+      "underage_cost_eur": 143659.16,
+      "overage_cost_eur": 252560.6,
+      "total_cost_eur": 396219.76,
+      "fill_rate_pct": 98.52
+    },
+    {
+      "stocking_policy": "90th Percentile (Conservative)",
+      "underage_cost_eur": 86299.41,
+      "overage_cost_eur": 332045.71,
+      "total_cost_eur": 418345.12,
+      "fill_rate_pct": 99.11
+    }
+  ],
+  "top5_shap": [
+    "store_dow_promo_mean_log",
+    "Day",
+    "Year",
+    "Sales_lag42",
+    "Promo"
+  ]
+}
